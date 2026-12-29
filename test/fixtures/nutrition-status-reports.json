@@ -1,0 +1,39 @@
+[
+  {
+    "url": "https://pmnpis.org.ph/app/api/analytics.json?dimension=dx%3AGYUzBjNGbdJ%3BXeh0z8r2ow8%3BprlKNHhZ1yb%3BSV1eFesKEYT%3BkD4M0W876FE%3BNru5jM59i7I%3BaQDhZCgclug%3BiMZSmZ0u8RP%3BfphU0NAtkgR.QWSbexgK5gJ%3BfphU0NAtkgR.YgjEkEuZgdy&dimension=pe%3ATHIS_YEAR%3BLAST_5_YEARS&showHierarchy=false&hierarchyMeta=false&includeMetadataDetails=true&includeNumDen=true&skipRounding=false&completedOnly=false&outputIdScheme=UID&filter=ou%3AUSER_ORGUNIT",
+    "payload": {
+      "headers": [{"name": "dx"}, {"name": "pe"}, {"name": "value"}, {"name": "numerator"}, {"name": "denominator"}, {"name": "factor"}, {"name": "multiplier"}, {"name": "divisor"}],
+      "metaData": {
+        "dimensions": {"dx": ["GYUzBjNGbdJ", "Xeh0z8r2ow8", "prlKNHhZ1yb", "SV1eFesKEYT", "kD4M0W876FE", "Nru5jM59i7I", "aQDhZCgclug", "iMZSmZ0u8RP", "fphU0NAtkgR.QWSbexgK5gJ", "fphU0NAtkgR.YgjEkEuZgdy"], "pe": ["2026", "2021", "2022", "2023", "2024", "2025"], "ou": ["DcGhhRsspFX"], "co": []},
+        "items": {"GYUzBjNGbdJ": {"name": "MBP-Nutrition-stunted -total-v1"}, "Xeh0z8r2ow8": {"name": "MBP-Nutrition-wasted -total-v1"}, "prlKNHhZ1yb": {"name": "MBP-Nutrition-underweight -total-v1"}, "SV1eFesKEYT": {"name": "MBP-Nutrition-overweight -total-v1"}, "kD4M0W876FE": {"name": "MBP-Nutrition-stunted -total-v2"}, "Nru5jM59i7I": {"name": "MBP-Nutrition-wasted -total-v2"}, "aQDhZCgclug": {"name": "MBP-Nutrition-underweight -total-v2"}, "iMZSmZ0u8RP": {"name": "MBP-Nutrition-overweight -total-v2"}, "fphU0NAtkgR.QWSbexgK5gJ": {"name": "M&E - LANA MBP - Nutrition -  OPT Coverage (0–59m weighed)"}, "fphU0NAtkgR.YgjEkEuZgdy": {"name": "M&E - LANA MBP - Nutrition -  OPT Coverage (0–59m weighed) - V2"}, "2026": {"name": "2026"}, "2021": {"name": "2021"}, "2022": {"name": "2022"}, "2023": {"name": "2023"}, "2024": {"name": "2024"}, "2025": {"name": "2025"}, "DcGhhRsspFX": {"name": "Philippines"}}
+      },
+      "rows": [
+        ["GYUzBjNGbdJ", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["Xeh0z8r2ow8", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["prlKNHhZ1yb", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["SV1eFesKEYT", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["kD4M0W876FE", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["Nru5jM59i7I", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["aQDhZCgclug", "2026", "2.0", "2.0", "1.0", "1.0", "1", "1"],
+        ["iMZSmZ0u8RP", "2026", "1.0", "1.0", "1.0", "1.0", "1", "1"],
+        ["fphU0NAtkgR.QWSbexgK5gJ", "2026", "1.0", "", "", "", "", ""],
+        ["fphU0NAtkgR.YgjEkEuZgdy", "2026", "1.0", "", "", "", "", ""]
+      ]
+    }
+  },
+  {
+    "url": "https://pmnpis.org.ph/app/api/analytics.json?dimension=dx%3AJ8JZw8I6x9K%3BTuNwUX14NFy%3BZS4DNYsjHoR%3BkO5bMUukcGC%3BzsDpL8uRYec%3BQukygje8jIQ%3BPJRuLRVX1K0%3BFiGx9kWLcNh&dimension=pe%3ATHIS_YEAR%3BLAST_5_YEARS&showHierarchy=false&hierarchyMeta=false&includeMetadataDetails=true&includeNumDen=true&skipRounding=false&completedOnly=false&outputIdScheme=UID&filter=ou%3AUSER_ORGUNIT",
+    "payload": {
+      "headers": [{"name": "dx"}, {"name": "pe"}, {"name": "value"}, {"name": "numerator"}, {"name": "denominator"}, {"name": "factor"}, {"name": "multiplier"}, {"name": "divisor"}],
+      "metaData": {
+        "dimensions": {"dx": ["TuNwUX14NFy", "zsDpL8uRYec", "Qukygje8jIQ", "PJRuLRVX1K0", "FiGx9kWLcNh"], "pe": ["2026", "2021", "2022", "2023", "2024", "2025"], "ou": ["DcGhhRsspFX"], "co": []},
+        "items": {"TuNwUX14NFy": {"name": "MBP-Nutrition-%Wasting V1"}, "zsDpL8uRYec": {"name": "MBP-Nutrition-%Stunting V2"}, "Qukygje8jIQ": {"name": "MBP-Nutrition-%Wasting v2"}, "PJRuLRVX1K0": {"name": "MBP-Nutrition-%Underweight V2"}, "FiGx9kWLcNh": {"name": "MBP-Nutrition-%Overweight V2"}, "2026": {"name": "2026"}, "2021": {"name": "2021"}, "2022": {"name": "2022"}, "2023": {"name": "2023"}, "2024": {"name": "2024"}, "2025": {"name": "2025"}, "DcGhhRsspFX": {"name": "Philippines"}}
+      },
+      "rows": [
+        ["TuNwUX14NFy", "2026", "200.0", "2.0", "1.0", "100.0", "100", "1"],
+        ["Qukygje8jIQ", "2026", "200.0", "2.0", "1.0", "100.0", "100", "1"],
+        ["PJRuLRVX1K0", "2026", "200.0", "2.0", "1.0", "100.0", "100", "1"]
+      ]
+    }
+  }
+]

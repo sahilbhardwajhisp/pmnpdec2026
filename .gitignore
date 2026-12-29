@@ -1,0 +1,24 @@
+node_modules
+
+# Dependencies — rebuilt with `npm install` from package-lock.json
+node_modules
+
+# Build output — regenerated with `npm run build`
+dist
+
+# Vite cache
+.vite
+
+# Environment files (secrets) — keep .env.example tracked
+.env
+.env.*
+!.env.example
+
+# Runtime and package-manager logs, including rotated logs
+*.log
+*.log.*
+*.log-[0-9]*
+logs/
+
+
+/src/data/combined/

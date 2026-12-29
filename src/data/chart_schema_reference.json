@@ -1,0 +1,1572 @@
+{
+    "adult_muac": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "note_functional_anthrop": {
+            "adult_muac_num": "field",
+            "note_func_assessment": "field",
+            "functionality_result": {
+                "adult_muac_fxn_num": "field",
+                "adult_muac_fxn_num_note": "field",
+                "adult_muac_fxn_perc": "field",
+                "adult_muac_fxn_note": "field",
+                "adult_muac_fxn_perc_note": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "muac_repeats": {
+            "type": "repeat_group",
+            "path": "muac_repeats",
+            "fields": {
+                "repeat_num": "field",
+                "muactool": {
+                    "muac_note": "field",
+                    "muac_a": "field",
+                    "muac_score1": "field",
+                    "muac_b": "field",
+                    "muac_score2": "field",
+                    "total_muac": "field",
+                    "muac_fxn": "field"
+                },
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "2",
+                "1",
+                "3"
+            ]
+        }
+    },
+    "child_muac": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "note_functional_anthrop": {
+            "child_muac_num": "field",
+            "note_func_assessment": "field",
+            "functionality_result": {
+                "child_muac_fxn_num": "field",
+                "child_muac_fxn_num_note": "field",
+                "child_muac_fxn_perc": "field",
+                "child_muac_fxn_note": "field",
+                "child_muac_fxn_perc_note": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "muac_repeats": {
+            "type": "repeat_group",
+            "path": "muac_repeats",
+            "fields": {
+                "repeat_num": "field",
+                "muactool": {
+                    "muac_note": "field",
+                    "muac_a": "field",
+                    "muac_score1": "field",
+                    "muac_b": "field",
+                    "muac_score2": "field",
+                    "total_muac": "field",
+                    "muac_fxn": "field"
+                },
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "2",
+                "1",
+                "3"
+            ]
+        }
+    },
+    "data_information_system": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "mgt_sys": {
+            "section6": {
+                "1": "field"
+            },
+            "fhsis_present": "field",
+            "opt_present": "field",
+            "mellpi_present": "field",
+            "pmnp_present": "field",
+            "iclinicsys_present": "field",
+            "oth_yn": "field",
+            "oth_name": "field",
+            "gaps_nis_a": "field"
+        },
+        "resources_sys": {
+            "note9_note": "field",
+            "clwin_yn": "field",
+            "clwin_qty": "field",
+            "clwin_qty_bhs": "field",
+            "clwin_qty_mnao": "field",
+            "clwnin_yn": "field",
+            "clwnin_qty": "field",
+            "clwnin_qty_bhs": "field",
+            "clwnin_qty_mnao": "field",
+            "printer_yn": "field",
+            "printer_qty": "field",
+            "printer_qty_bhs": "field",
+            "printer_qty_mnao": "field",
+            "sgs_yn": "field",
+            "sgs_qty": "field",
+            "sgs_qty_bhs": "field",
+            "sgs_qty_mnao": "field",
+            "emrgncy_light_yn": "field",
+            "emrgncy_light_qty": "field",
+            "emrgncy_light_qty_bhs": "field",
+            "emrgncy_light_qty_mnao": "field",
+            "it_mo": "field",
+            "it_dbds": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "demographic_socioeconomic": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "sd_info": {
+            "brgys": "field",
+            "brgy_isla_num": "field",
+            "brgy_mount_num": "field",
+            "brgy_gida_num": "field",
+            "brgy_hrisk_num": "field",
+            "pop_cph": "field",
+            "datayear_cph": "field",
+            "totalpop_npmo": "field",
+            "hhpop_npmo": "field",
+            "ippop_npmo": "field",
+            "poverty_inc": "field",
+            "datayear_pov_inc": "field",
+            "income_class": "field",
+            "income_src": "field"
+        },
+        "pop_info": {
+            "pop_grp": "field",
+            "months06pop_npmo": "field",
+            "months6pop": "field",
+            "months611pop_npmo": "field",
+            "pop_6to23_npmo": "field",
+            "pop_under1yo_npmo": "field",
+            "pop_0to12_npmo": "field",
+            "months1223pop_npmo": "field",
+            "popless5_npmo": "field",
+            "pop_12to59_npmo": "field",
+            "pop23yr_npmo": "field",
+            "pop_2to4_npmo": "field",
+            "pop34yr_npmo": "field",
+            "pop4yr_npmo": "field",
+            "pop_10to49_npmo": "field",
+            "pregpop_npmo": "field",
+            "datasource_pop": "field"
+        },
+        "platf_info": {
+            "note_hfacility2": "field",
+            "hf_rhu": "field",
+            "hf_birth": "field",
+            "hf_phl": "field",
+            "hf_nonphl": "field",
+            "hf_dcc": "field",
+            "hf_edc": "field",
+            "hf_bhs": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "digital_scale": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "note_functional_anthrop": {
+            "dscale_num": "field",
+            "note_func_assessment": "field",
+            "functionality_result": {
+                "dscale_fxn_num": "field",
+                "dscale_fxn_num_note": "field",
+                "dscale_fxn_perc": "field",
+                "dscale_fxn_note": "field",
+                "dscale_fxn_perc_note": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "dscale_repeats": {
+            "type": "repeat_group",
+            "path": "dscale_repeats",
+            "fields": {},
+            "preview": []
+        }
+    },
+    "equipment_supplies": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "supplies": {
+            "note7": "field",
+            "comm_date": "field",
+            "bfkit_qty": "field",
+            "dwm_qty": "field",
+            "ifa_qty": "field",
+            "mnp_qty": "field",
+            "mms_qty": "field",
+            "rusf_qty": "field",
+            "rutf_qty": "field",
+            "va_qty_100": "field",
+            "va_qty_200": "field"
+        },
+        "jobaids": {
+            "note8_jobaids": "field",
+            "jaids_date": "field",
+            "cgs_qty": "field",
+            "wtchrt_qty": "field",
+            "pgbk_qty": "field",
+            "iycfcrd_qty": "field",
+            "pgpny_qty": "field",
+            "ngmf_qty": "field",
+            "othja_yn": "field",
+            "othja_txt": "field",
+            "othja_qty": "field"
+        },
+        "othequipment": {
+            "note_equip": "field",
+            "othequip_date": "field",
+            "autoclave_qty": "field",
+            "bpa_qty": "field",
+            "cis_qty": "field",
+            "sss_qty": "field",
+            "ssc_qty": "field",
+            "bs_qty": "field",
+            "ovum_qty": "field",
+            "mf_qty": "field",
+            "tfwt_qty": "field",
+            "tfwot_qty": "field",
+            "srs_qty": "field",
+            "oph_qty": "field",
+            "otos_qty": "field",
+            "wtfb_qty": "field",
+            "ss_qty": "field",
+            "stet_qty": "field"
+        },
+        "equipment": {
+            "date_anthrop": "field",
+            "wt_adult_total": "field",
+            "wt_child_total1": "field",
+            "ht_adult_total2": "field",
+            "ht_child_total2": "field",
+            "muac_adult_type_qty": "field",
+            "muac_child_total2": "field"
+        },
+        "note_tracking": {
+            "track_anthro": "field",
+            "anthro_calibrate": "field",
+            "calibrate_freq": "field",
+            "mitigate_anthro": "field",
+            "track_supp": "field",
+            "mitigate_supp": "field",
+            "track_jaid": "field",
+            "mitigate_jaid": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "financing": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "note": "field",
+        "site_info": {
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field",
+            "year_minusone": "field"
+        },
+        "finance": {
+            "hnbudget": "field",
+            "lnap_yr1": "field",
+            "aip_yr1": "field",
+            "hnexpended_amt1": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "hanging_scale": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "note_functional_anthrop": {
+            "hscale_num": "field",
+            "note_func_assessment": "field",
+            "functionality_result": {
+                "hscale_fxn_num": "field",
+                "hscale_fxn_num_note": "field",
+                "hscale_fxn_perc": "field",
+                "hscale_fxn_note": "field",
+                "hscale_fxn_perc_note": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "hscale_repeats": {
+            "type": "repeat_group",
+            "path": "hscale_repeats",
+            "fields": {
+                "repeat_num": "field",
+                "hangingscale": {
+                    "hscale_note": "field",
+                    "hscale_a": "field",
+                    "hscale_score1": "field",
+                    "hscale_b": "field",
+                    "hscale_score2": "field",
+                    "hscale_c": "field",
+                    "hscale_score3": "field",
+                    "hscale_d": "field",
+                    "hscale_score4": "field",
+                    "hscale_e": "field",
+                    "hscale_score5": "field",
+                    "hscale_f": "field",
+                    "hscale_score6": "field",
+                    "hscale_g": "field",
+                    "hscale_score7": "field",
+                    "hscale_total": "field",
+                    "hscale_fxn": "field"
+                },
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "2",
+                "1",
+                "3"
+            ]
+        }
+    },
+    "height_board": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "note_functional_anthrop": {
+            "hboard_num": "field",
+            "note_func_assessment": "field",
+            "functionality_result": {
+                "hboard_fxn_num": "field",
+                "hboard_fxn_num_note": "field",
+                "hboard_fxn_perc": "field",
+                "hboard_fxn_note": "field",
+                "hboard_fxn_perc_note": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "hboard_repeats": {
+            "type": "repeat_group",
+            "path": "hboard_repeats",
+            "fields": {
+                "repeat_num": "field",
+                "heightboard": {
+                    "hboard_note": "field",
+                    "hboard_a": "field",
+                    "hboard_score1": "field",
+                    "hboard_b": "field",
+                    "hboard_score2": "field",
+                    "hboard_c": "field",
+                    "hboard_score3": "field",
+                    "hboard_d": "field",
+                    "hboard_score4": "field",
+                    "hboard_e": "field",
+                    "hboard_score5": "field",
+                    "total_hboard": "field",
+                    "hboard_fxn": "field"
+                },
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "1"
+            ]
+        }
+    },
+    "human_resource": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "hnhr_grp": {
+            "hrh_note": "field",
+            "mho": {
+                "mho_num": "field",
+                "mho_per": "field",
+                "mho_permanent": "field",
+                "mho_cont": "field",
+                "mho_contractual": "field",
+                "mho_doh": "field",
+                "mho_doh_hrh": "field",
+                "mho_sum": "field",
+                "mho_sum_cov": "field",
+                "mho_sumcov_note": "field"
+            },
+            "physician": {
+                "php_num": "field",
+                "php_per": "field",
+                "php_permanent": "field",
+                "php_cont": "field",
+                "php_contractual": "field",
+                "php_doh": "field",
+                "php_doh_hrh": "field",
+                "php_sum": "field",
+                "doc_total": "field",
+                "php_sum_cov": "field",
+                "php_sumcov_note": "field"
+            },
+            "nurse": {
+                "phn_num": "field",
+                "phn_permanent": "field",
+                "phn_contractual": "field",
+                "phn_doh_hrh": "field",
+                "phn_total": "field"
+            },
+            "midwife": {
+                "mm_num": "field",
+                "mm_permanent": "field",
+                "mm_contractual": "field",
+                "mm_doh_hrh": "field",
+                "mm_total": "field"
+            },
+            "nd": {
+                "nd_num": "field",
+                "nd_per": "field",
+                "nd_permanent": "field",
+                "nd_cont": "field",
+                "nd_contractual": "field",
+                "nd_doh": "field",
+                "nd_doh_hrh": "field",
+                "nd_total": "field",
+                "nd_sum_cov": "field",
+                "nd_sumcov_note": "field"
+            },
+            "medtech": {
+                "medtech_num": "field",
+                "medtech_per": "field",
+                "medtech_permanent": "field",
+                "medtech_cont": "field",
+                "medtech_contractual": "field",
+                "medtech_doh": "field",
+                "medtech_doh_hrh": "field",
+                "medtech_total": "field",
+                "mt_sum_cov": "field",
+                "mt_sumcov_note": "field"
+            },
+            "pharma": {
+                "pharma_num": "field",
+                "pharma_per": "field",
+                "pharma_permanent": "field",
+                "pharma_cont": "field",
+                "pharma_contractual": "field",
+                "pharma_doh": "field",
+                "pharma_doh_hrh": "field",
+                "pharma_total": "field",
+                "pharma_sum_cov": "field",
+                "pharma_sumcov_note": "field"
+            },
+            "chw": {
+                "bhw_num_total": "field",
+                "bns_num": "field",
+                "bns_bhw": "field"
+            },
+            "hsp_total": "field",
+            "chw_total": "field"
+        },
+        "hnhr_ips_grp": {
+            "note_ip": "field",
+            "mho_ips_sum": "field",
+            "php_ips_sum": "field",
+            "phn_ips_sum": "field",
+            "mm_ips_sum": "field",
+            "nd_ips_sum": "field",
+            "medtech_ips_sum": "field",
+            "pharma_ips_sum": "field",
+            "bhw_num_ips": "field",
+            "bns_num_ips": "field"
+        },
+        "naonpc_grp": {
+            "nao_npc01": "field",
+            "nao_fulltime": "field",
+            "nao_years": "field",
+            "nao_under": "field",
+            "nao_npc02": "field",
+            "npc_fulltime": "field",
+            "npc_years": "field",
+            "npc_under": "field"
+        },
+        "hrh_oth_grp": {
+            "hrh_j": "field",
+            "hrh_i": "field",
+            "hrh_a": "field",
+            "hrh_b": "field",
+            "hrh_e": "field",
+            "hrh_d": "field",
+            "hrh_g": "field",
+            "hrh_f": "field",
+            "hrh_h": "field",
+            "hrh_c": "field",
+            "si_num": "field"
+        },
+        "hsptrain_grp": {
+            "hiycmhn_trained_hsp": "field",
+            "uhcpcw_trained_hsp": "field",
+            "imci_trained_hsp": "field",
+            "nie_trained_hsp": "field",
+            "pimam_trained_hsp": "field",
+            "tcnsd_trained_hsp": "field",
+            "tcnsd_cmnd_hsp": "field",
+            "eccd1_hsp": "field",
+            "eccd2_hsp": "field"
+        },
+        "chwtrain_grp": {
+            "npm_num_chw": "field",
+            "bhw_num_chw": "field",
+            "bns_num_chw": "field",
+            "imci_num_chw": "field",
+            "nie_num_chw": "field",
+            "pimam_num_chw": "field",
+            "ohg_num_chw": "field",
+            "tcnsd_cmnd_chw": "field",
+            "eccd1_chw": "field",
+            "eccd2_chw": "field"
+        },
+        "leadtrain_grp": {
+            "npm_num_lead": "field",
+            "sp_num_lead": "field",
+            "lhearn_num_lead": "field",
+            "tgilnap_num_lead": "field",
+            "hlgp_num_lead": "field",
+            "uhcic_num_lead": "field",
+            "sbc_num_lead": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "medtech1_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "medtech1_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "medtech2_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "medtech2_areas_rep_repeats",
+            "fields": {
+                "repeat_num_md2": "field",
+                "mt_cont_areas": "field",
+                "mt_cont_cov": "field",
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "1"
+            ]
+        },
+        "medtech3_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "medtech3_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "mho1_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "mho1_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "mho2_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "mho2_areas_rep_repeats",
+            "fields": {
+                "repeat_num_mho2": "field",
+                "mho_cont_areas": "field",
+                "mho_cont_cov": "field",
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "1"
+            ]
+        },
+        "mho3_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "mho3_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "nd1_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "nd1_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "nd2_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "nd2_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "nd3_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "nd3_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "pharma1_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "pharma1_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "pharma2_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "pharma2_areas_rep_repeats",
+            "fields": {
+                "repeat_num_pharm2": "field",
+                "pharma_cont_areas": "field",
+                "pharma_cont_cov": "field",
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "1"
+            ]
+        },
+        "pharma3_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "pharma3_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "php1_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "php1_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "php2_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "php2_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        },
+        "php3_areas_rep_repeats": {
+            "type": "repeat_group",
+            "path": "php3_areas_rep_repeats",
+            "fields": {},
+            "preview": []
+        }
+    },
+    "leadership_governance": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "grp_section2": {
+            "1": {
+                "section2": {
+                    "1a": "field"
+                },
+                "lnc_yn": "field",
+                "lnc_num": "field",
+                "lnc_mem": "field",
+                "lnc_mem_trng": "field",
+                "lnc_mem_num": "field",
+                "lnc_score1": "field",
+                "test1": "field",
+                "lnc_mem_npm": "field",
+                "lnc_npm_oth": "field",
+                "lnc_mtg_qtr": "field",
+                "lnc_score2": "field",
+                "test2": "field",
+                "lnc_mtg_min": "field",
+                "lnc_score3": "field",
+                "test3": "field",
+                "opt_conso": "field",
+                "lnc_score4a": "field",
+                "test4a": "field",
+                "sw_conso": "field",
+                "lnc_score4b": "field",
+                "test4b": "field",
+                "nutri_monitoring": "field",
+                "lnc_score10": "field",
+                "test10": "field",
+                "q_moni": "field",
+                "lnc_score11": "field",
+                "test11": "field",
+                "pir_conduct": "field",
+                "pir_report": "field",
+                "lnc_score12": "field",
+                "test12": "field",
+                "nut_report": "field",
+                "lnc_score5": "field",
+                "test5": "field",
+                "marginalized_sec": "field",
+                "lnc_participation": "field",
+                "lgu_budget": "field",
+                "lnc_score8": "field",
+                "test8": "field"
+            }
+        },
+        "section2": {
+            "2_stat": {
+                "lnap_mun": "field",
+                "lnap_reso": "field",
+                "section2_stat": "field",
+                "mnap_ldp": "field",
+                "lnc_score6": "field",
+                "test6": "field",
+                "mnap_aip": "field",
+                "lnc_score7": "field",
+                "test7": "field",
+                "lnap_nutri_situation": "field",
+                "lnap_compo": "field",
+                "comp_a": "field",
+                "lnap_score1": "field",
+                "ltest1": "field",
+                "comp_b": "field",
+                "lnap_score2": "field",
+                "ltest2": "field",
+                "comp_b_ppas": "field",
+                "comp_c": "field",
+                "lnap_score3": "field",
+                "ltest3": "field",
+                "comp_c_ppas": "field",
+                "comp_d": "field",
+                "lnap_score4": "field",
+                "ltest4": "field",
+                "comp_d_ppas": "field",
+                "comp_e": "field",
+                "lnap_score5": "field",
+                "ltest5": "field",
+                "comp_f": "field",
+                "lnap_score6": "field",
+                "ltest6": "field",
+                "comp_g": "field",
+                "lnap_score7a": "field",
+                "ltest7a": "field",
+                "comp_h": "field",
+                "lnap_score7b": "field",
+                "ltest7b": "field",
+                "total_lnap": "field",
+                "test_total": "field",
+                "lnap_score_npmo": "field",
+                "test_total_fnc": "field",
+                "nutri_intervention": "field",
+                "lnc_score9": "field",
+                "lnc_total": "field",
+                "test9": "field",
+                "lnc_fnc": "field",
+                "computation_lnc": "field",
+                "test_lnc": "field"
+            },
+            "1a_note": {
+                "brgy_bnc": "field",
+                "brgy_a": "field",
+                "brgy_b": "field",
+                "brgy_c": "field",
+                "brgy_d": "field",
+                "brgy_nodata": "field",
+                "note_nodata": "field"
+            },
+            "3_note": {
+                "note4": "field",
+                "res_a": "field",
+                "res_b": "field",
+                "res_c": "field",
+                "res_d": "field",
+                "res_e": "field",
+                "res_f": "field",
+                "res_g": "field",
+                "res_h": "field",
+                "res_i": "field",
+                "res_j": "field",
+                "res_k": "field",
+                "res_l": "field",
+                "res_m": "field",
+                "res_n": "field",
+                "res_o": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "length_board": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "note_functional_anthrop": {
+            "lboard_num": "field",
+            "note_func_assessment": "field",
+            "functionality_result": {
+                "lboard_fxn_num": "field",
+                "lboard_fxn_num_note": "field",
+                "lboard_fxn_perc": "field",
+                "lboard_fxn_note": "field",
+                "lboard_fxn_perc_note": "field"
+            }
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field",
+        "lboard_repeats": {
+            "type": "repeat_group",
+            "path": "lboard_repeats",
+            "fields": {
+                "repeat_num": "field",
+                "lengthboard": {
+                    "lboard_note": "field",
+                    "lboard_a": "field",
+                    "lboard_score1": "field",
+                    "lboard_b": "field",
+                    "lboard_score2": "field",
+                    "lboard_c": "field",
+                    "lboard_score3": "field",
+                    "lboard_d": "field",
+                    "lboard_score4": "field",
+                    "lboard_e": "field",
+                    "lboard_score5": "field",
+                    "total_lboard": "field",
+                    "lboard_fxn": "field"
+                },
+                "PARENT_KEY": "field",
+                "KEY": "field"
+            },
+            "preview": [
+                "2",
+                "1",
+                "3"
+            ]
+        }
+    },
+    "nutrition_status": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "section_opt": {
+            "opt_count": "field",
+            "popwasting_count_npmo": "field",
+            "wasted_boys": "field",
+            "wasted_girls": "field",
+            "popwasting_npmo": "field",
+            "popstunted_count_npmo": "field",
+            "stunted_boys": "field",
+            "stunted_girls": "field",
+            "popstunted_npmo": "field",
+            "underweight_count_npmo": "field",
+            "underweight_boys": "field",
+            "underweight_girls": "field",
+            "underweight_npmo": "field",
+            "datasource_opt": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "sbcc": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "sbc_plan": {
+            "sbcc_plan": "field",
+            "sbcc_imp": "field",
+            "sbcc_coor": "field",
+            "sbcc_eval": "field"
+        },
+        "coverage": {
+            "sbcc_fp_num": "field"
+        },
+        "hp_personnel": {
+            "sbcc_person": "field",
+            "sbcc_person_num": "field",
+            "person_trained_total": "field"
+        },
+        "HP_materials": {
+            "sbcc_mats": "field",
+            "sbcc_mats_type": "field",
+            "sbcc_mats_sample": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "service_delivery": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "mcc_indicator": {
+            "mcc_indicator_note": "field",
+            "msup_a_sum2": "field",
+            "msup_b_sum2": "field",
+            "msup_d_sum2": "field",
+            "msup_c_sum2": "field",
+            "hn_a1": "field",
+            "hn_e1": "field",
+            "hn_f1": "field",
+            "hn_b1": "field",
+            "msup_f_sum2": "field",
+            "msup_e_sum2": "field"
+        },
+        "iycf_indicators": {
+            "iycf_indicators_note": "field",
+            "hn_g1": "field",
+            "hn_h1": "field",
+            "hn_i1": "field",
+            "hn_j1": "field",
+            "hn_k1": "field",
+            "hn_d1": "field",
+            "hn_c1": "field",
+            "iycf_a_sum2": "field",
+            "iycf_b_sum2": "field",
+            "iycf_c_sum2": "field",
+            "msup_i1_sum2": "field",
+            "msup_i2_sum2": "field",
+            "msup_h_sum2": "field",
+            "msup_h2_sum2": "field",
+            "vas_j1_sum2": "field",
+            "vas2_i1_sum2": "field"
+        },
+        "pimam_indicators": {
+            "pimam_indicators_note": "field",
+            "pimam_a_sum2": "field",
+            "pimam_a1_sum2": "field",
+            "pimam_a2_sum2": "field",
+            "pimam_a3_sum2": "field",
+            "pimam_a4_sum2": "field",
+            "pimam_a5_sum2": "field",
+            "pimam_b_sum2": "field",
+            "pimam_b1_sum2": "field",
+            "pimam_b2_sum2": "field",
+            "pimam_b3_sum2": "field"
+        },
+        "wash_indicators": {
+            "wash_a_sum2": "field",
+            "wash_a1_sum2": "field",
+            "wash_a2_sum2": "field",
+            "wash_a3_sum2": "field",
+            "wash_2_sum2": "field",
+            "wash_3_sum2": "field",
+            "wash_e_sum2": "field",
+            "wash_4_sum2": "field",
+            "wash_41_sum2": "field",
+            "wash_42_sum2": "field",
+            "wash_43_sum2": "field"
+        },
+        "eccd_indicators": {
+            "eccd_indicators_note": "field",
+            "eccd_a1": "field",
+            "eccd_b1": "field",
+            "eccd_c1": "field",
+            "eccd_e1": "field",
+            "eccd_d1": "field",
+            "pdc_a1": "field",
+            "cdw_a1": "field",
+            "ffg_a1": "field",
+            "fcu_a1": "field",
+            "hhip4pspop_fhis": "field"
+        },
+        "ip_note": {
+            "ip_cov_yes": "field",
+            "ip_coverage": "field",
+            "ip_figures": "field",
+            "ip_fhsis_pmnp": "field",
+            "ip_fhsis_anc": "field",
+            "ip_fhsis_pnc": "field",
+            "ip_fhsis_eccdm": "field",
+            "ip_fhsis_iycf": "field",
+            "ip_fhsis_ms": "field",
+            "ip_fhsis_eccdc": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    },
+    "stakeholder_partnerships": {
+        "SubmissionDate": "field",
+        "starttime": "field",
+        "endtime": "field",
+        "deviceid": "field",
+        "change_ver": "field",
+        "username": "field",
+        "site_info": {
+            "note": "field",
+            "real_training": "field",
+            "list_site": "field",
+            "site_id": "field",
+            "site_name": "field",
+            "region": "field",
+            "region_label": "field",
+            "province": "field",
+            "province_label": "field",
+            "municipality": "field",
+            "municipality_label": "field",
+            "details": "field",
+            "auto_date": "field",
+            "year": "field"
+        },
+        "section_cso": {
+            "cso_yn": "field",
+            "cso_num": "field",
+            "cso_focus": "field",
+            "cso_focus_oth": "field",
+            "cso_focus07": "field",
+            "cso_niem": "field",
+            "cso_niem_oth": "field",
+            "cso_num_dp": "field"
+        },
+        "lgu_verified": {
+            "approvedby": "field",
+            "uploadedby": "field"
+        },
+        "meta": {
+            "audit": "field",
+            "instanceID": "field",
+            "instanceName": "field"
+        },
+        "KEY": "field",
+        "SubmitterID": "field",
+        "SubmitterName": "field",
+        "AttachmentsPresent": "field",
+        "AttachmentsExpected": "field",
+        "Status": "field",
+        "ReviewState": "field",
+        "DeviceID": "field",
+        "Edits": "field",
+        "FormVersion": "field"
+    }
+}

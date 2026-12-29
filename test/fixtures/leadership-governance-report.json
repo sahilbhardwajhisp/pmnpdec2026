@@ -1,0 +1,64 @@
+{
+  "url": "https://pmnpis.org.ph/app/api/analytics.json?dimension=dx%3AEnQHRUkRRvF%3BES7tm93fGhP%3BApNvWDvom9Z%3BfphU0NAtkgR.pRPqk0ZlofS%3BdRrc8Zv5xJl.eC3mEBNUUJC%3BdRrc8Zv5xJl.BtESpXe2Hq0%3BdRrc8Zv5xJl.E3bTiyj5b2K%3BdRrc8Zv5xJl.DOEQ3xeIgQo%3BdRrc8Zv5xJl.EBp53lWKLxG%3BYEyKRIThy0b.ClzSN64cwcs%3BdRrc8Zv5xJl.v8gxI0z1bc2%3BdRrc8Zv5xJl.YD71JgDYjPf%3BdRrc8Zv5xJl.Awz3KedXv0K%3BdRrc8Zv5xJl.CHpOyFIhmkr%3BdRrc8Zv5xJl.wNWSKKjd4aO%3BdRrc8Zv5xJl.z1OlPUoxcSN%3BbnHaNO58LWc.W1GUyOJQ8S8%3BjQhyxAFRXbE%3BTtJMDMi9ePj%3BycVlZdq09E3%3BdRrc8Zv5xJl.yS8jkX7txS8%3BdRrc8Zv5xJl.UIuzw7R1fXu%3BdRrc8Zv5xJl.dCqwwT7OZE5%3BdRrc8Zv5xJl.xCmpxar9zwj%3BdRrc8Zv5xJl.KgHOis85AJH%3BdRrc8Zv5xJl.tjyd1dztD7m%3BdRrc8Zv5xJl.lgf8BdF62oX%3BdRrc8Zv5xJl.Fxv3VZaC6Pb%3BdRrc8Zv5xJl.ZUe4k5mCIEB%3BdRrc8Zv5xJl.zEdGfiYxiJd%3BdRrc8Zv5xJl.xelvhkhtkef%3BdRrc8Zv5xJl.URzWk4sEcoe%3BdRrc8Zv5xJl.v2tH73KLrHc%3BdRrc8Zv5xJl.KWgkPonpPJt%3BdRrc8Zv5xJl.T4tTzhjifEH%3Byik2LVejrFg%3Bos6ESkaF7ia%3BdRrc8Zv5xJl.SUrFjtNtJ67%3BttkxieKzIpk%3BIEMgPma6WWH%3BdRrc8Zv5xJl.m3wSbdZFFl1%3BdRrc8Zv5xJl.lpBy0iDDbNg%3BdRrc8Zv5xJl.dXHaAFojhfY%3BdRrc8Zv5xJl.elgV5yQnvxR%3BdRrc8Zv5xJl.IklumBipy5U&dimension=pe%3ATHIS_YEAR&showHierarchy=false&hierarchyMeta=false&includeMetadataDetails=true&includeNumDen=true&skipRounding=false&completedOnly=false&outputIdScheme=UID&filter=ou%3AUSER_ORGUNIT",
+  "report": {
+    "headers": [{"name":"dx"},{"name":"pe"},{"name":"value"},{"name":"numerator"},{"name":"denominator"},{"name":"factor"},{"name":"multiplier"},{"name":"divisor"}],
+    "metaData": {
+      "items": {
+        "DcGhhRsspFX": {"uid":"DcGhhRsspFX","name":"Philippines","dimensionItemType":"ORGANISATION_UNIT"},
+        "2026": {"uid":"2026","name":"2026","dimensionItemType":"PERIOD"},
+        "fphU0NAtkgR.pRPqk0ZlofS": {"name":"M&E - LANA MBP - Demographics - Number of Barangays","valueType":"INTEGER_ZERO_OR_POSITIVE","aggregationType":"SUM"},
+        "bnHaNO58LWc.W1GUyOJQ8S8": {"name":"LNAP - Barangay Leadership and Governance BRGY - Governance - Existence of Barangay Nutrition Committee","valueType":"BOOLEAN","aggregationType":"SUM"},
+        "dRrc8Zv5xJl.Awz3KedXv0K": {"name":"LNAP - Municipal Leadership and Governance LGU - Governance - Monitoring visits conducted and documented at least twice a year doc","valueType":"LONG_TEXT","aggregationType":"NONE"},
+        "dRrc8Zv5xJl.SUrFjtNtJ67": {"name":"LNAP - Municipal Leadership and Governance LGU - Governance - Nutrition Situation Section Present","valueType":"BOOLEAN","aggregationType":"SUM"},
+        "dRrc8Zv5xJl.lgf8BdF62oX": {"name":"LNAP - Municipal Leadership and Governance MBP - Governance - Implementation of NNC Resolution 2012/2018","valueType":"BOOLEAN","aggregationType":"SUM"}
+      },
+      "dimensions": {
+        "dx": [
+          "fphU0NAtkgR.pRPqk0ZlofS", "dRrc8Zv5xJl.eC3mEBNUUJC", "dRrc8Zv5xJl.BtESpXe2Hq0", "dRrc8Zv5xJl.E3bTiyj5b2K", "dRrc8Zv5xJl.DOEQ3xeIgQo", "dRrc8Zv5xJl.EBp53lWKLxG", "dRrc8Zv5xJl.v8gxI0z1bc2", "dRrc8Zv5xJl.YD71JgDYjPf", "dRrc8Zv5xJl.Awz3KedXv0K", "dRrc8Zv5xJl.CHpOyFIhmkr", "dRrc8Zv5xJl.wNWSKKjd4aO", "dRrc8Zv5xJl.z1OlPUoxcSN", "bnHaNO58LWc.W1GUyOJQ8S8",
+          "dRrc8Zv5xJl.yS8jkX7txS8", "dRrc8Zv5xJl.UIuzw7R1fXu", "dRrc8Zv5xJl.dCqwwT7OZE5", "dRrc8Zv5xJl.xCmpxar9zwj", "dRrc8Zv5xJl.KgHOis85AJH", "dRrc8Zv5xJl.tjyd1dztD7m", "dRrc8Zv5xJl.lgf8BdF62oX", "dRrc8Zv5xJl.Fxv3VZaC6Pb", "dRrc8Zv5xJl.ZUe4k5mCIEB", "dRrc8Zv5xJl.zEdGfiYxiJd", "dRrc8Zv5xJl.xelvhkhtkef", "dRrc8Zv5xJl.URzWk4sEcoe", "dRrc8Zv5xJl.v2tH73KLrHc", "dRrc8Zv5xJl.KWgkPonpPJt", "dRrc8Zv5xJl.T4tTzhjifEH",
+          "dRrc8Zv5xJl.SUrFjtNtJ67", "dRrc8Zv5xJl.m3wSbdZFFl1", "dRrc8Zv5xJl.lpBy0iDDbNg", "dRrc8Zv5xJl.dXHaAFojhfY", "dRrc8Zv5xJl.elgV5yQnvxR", "dRrc8Zv5xJl.IklumBipy5U"
+        ],
+        "pe": ["2026"], "ou": ["DcGhhRsspFX"], "co": []
+      }
+    },
+    "rowContext": {},
+    "rows": [
+      ["fphU0NAtkgR.pRPqk0ZlofS","2026","116.0","","","","",""],
+      ["dRrc8Zv5xJl.eC3mEBNUUJC","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.BtESpXe2Hq0","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.E3bTiyj5b2K","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.DOEQ3xeIgQo","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.EBp53lWKLxG","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.v8gxI0z1bc2","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.YD71JgDYjPf","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.Awz3KedXv0K","2026","","","","","",""],
+      ["dRrc8Zv5xJl.Awz3KedXv0K","2026","","","","","",""],
+      ["dRrc8Zv5xJl.CHpOyFIhmkr","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.wNWSKKjd4aO","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.z1OlPUoxcSN","2026","2.0","","","","",""],
+      ["bnHaNO58LWc.W1GUyOJQ8S8","2026","4.0","","","","",""],
+      ["dRrc8Zv5xJl.yS8jkX7txS8","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.UIuzw7R1fXu","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.dCqwwT7OZE5","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.xCmpxar9zwj","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.KgHOis85AJH","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.tjyd1dztD7m","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.lgf8BdF62oX","2026","0.0","","","","",""],
+      ["dRrc8Zv5xJl.Fxv3VZaC6Pb","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.ZUe4k5mCIEB","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.zEdGfiYxiJd","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.xelvhkhtkef","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.URzWk4sEcoe","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.v2tH73KLrHc","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.KWgkPonpPJt","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.T4tTzhjifEH","2026","1.0","","","","",""],
+      ["dRrc8Zv5xJl.SUrFjtNtJ67","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.m3wSbdZFFl1","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.lpBy0iDDbNg","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.dXHaAFojhfY","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.elgV5yQnvxR","2026","2.0","","","","",""],
+      ["dRrc8Zv5xJl.IklumBipy5U","2026","2.0","","","","",""]
+    ],
+    "width": 8, "headerWidth": 8, "height": 35
+  }
+}
