@@ -93,16 +93,6 @@ a {
     margin-left: 1rem;
 }
 
-.data-type-label {
-    background: rgba(255, 255, 255, 0.15);
-    padding: 0.5rem 1rem;
-    border-radius: 6px;
-    font-size: 0.9rem;
-    color: white;
-    font-weight: 600;
-    white-space: nowrap;
-}
-
 /* Filter Section */
 .filter-section {
     background: #f5f5f5;
@@ -478,6 +468,53 @@ a {
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--primary-color);
+}
+
+/* Demographic categories use the same accents as the charts, not a severity scale. */
+.coverage-item.demographic-group {
+    --group-ink: color-mix(in srgb, var(--group-accent) 50%, #16292e);
+    border-top: 3px solid var(--group-accent);
+    background: color-mix(in srgb, var(--group-accent) 9%, white);
+    align-items: center;
+    justify-content: center;
+}
+
+.demographic-group .coverage-label {
+    color: var(--text-dark);
+}
+
+.demographic-group .coverage-value,
+.demographic-group .coverage-perc {
+    color: var(--group-ink);
+}
+
+.demographic-group .coverage-perc {
+    position: static;
+    margin-top: 0.35rem;
+    background: color-mix(in srgb, var(--group-accent) 16%, white);
+}
+
+.progress-label.facility-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.facility-heading h5 {
+    font-size: inherit;
+    font-weight: 600;
+}
+
+.facility-heading small,
+.facility-no-breakdown {
+    font-size: 0.75rem;
+    color: var(--text-light);
+}
+
+.facility-no-breakdown {
+    flex: 1;
 }
 
 /* Progress Bars */

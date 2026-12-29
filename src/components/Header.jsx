@@ -60,8 +60,6 @@ const Header = () => {
                     ⛶ Fullscreen
                 </button>
 
-                <span className="data-type-label">Official Data</span>
-
                 <LogoLink href="https://doh.gov.ph/pmnp" label="Philippine Multisectoral Nutrition Project (PMNP)">
                     <img src={pmnpLogo} alt="PMNP" className="logo" style={{ height: '50px', width: 'auto' }} />
                 </LogoLink>

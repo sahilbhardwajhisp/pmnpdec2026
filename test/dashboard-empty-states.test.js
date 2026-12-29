@@ -71,14 +71,20 @@ test('all chart types ignore labels and styling, list only reported zeros, and s
     }
 });
 
-test('Dashboard 1 labels the snapshot year and location, displays the sample counts, and never prints a missing GIDA percentage', () => {
+test('the header keeps the fullscreen control without an Official Data badge', async () => {
+    const { default: Header } = await vite.ssrLoadModule('/src/components/Header.jsx');
+    const header = text(renderToStaticMarkup(createElement(Header)));
+    assert.match(header, /Fullscreen/);
+    assert.doesNotMatch(header, /Official Data/i);
+});
+
+test('demographic Key Figures starts with the cards for both year modes and omits missing GIDA percentages', () => {
     const state = analyticsState(url, {
         url, ou: { scope: 'user', name: 'Philippines' }, period: '2026',
         values: { totalPop: 63792, totalHH: 18450, totalBrgys: 116, avgPoverty: 5.77, brgyGida: 9 },
     });
     const all = text(render('demographic_socioeconomic', state));
-    assert.match(all, /Philippines · Latest reported year: 2026/);
-    assert.match(all, /Total Population 63,792/);
+    assert.match(all, /Key Figures Total Population 63,792 Population reported for 2026/);
     assert.match(all, /Households 18,450 No Available Data/);
     assert.match(all, /Total Barangays 116 9 GIDA/);
     assert.match(all, /Poverty Rate 5\.77%/);
@@ -86,9 +92,49 @@ test('Dashboard 1 labels the snapshot year and location, displays the sample cou
     const selected = text(render('demographic_socioeconomic', {
         ...state, ou: { scope: 'province', name: 'Selected province' }, period: '2025', values: { totalPop: 0 },
     }, { year: '2025' }));
-    assert.match(selected, /Selected province · Reporting year: 2025/);
-    assert.match(selected, /Total Population 0/);
+    assert.match(selected, /Key Figures Total Population 0 Population reported for 2025/);
     assert.doesNotMatch(selected, /Latest reported|Philippines|2026/);
+});
+
+test('demographic population cards keep distinct category colors for reported, zero and missing counts', () => {
+    const html = render('demographic_socioeconomic', loaded({ pop059: 2, popPLW: 0, pregnant_lactating: 0, popWRA: 8 }));
+    const cards = [...html.matchAll(/--group-accent:(#[\da-f]{6})[^>]*><div class="coverage-label">([^<]+)</gi)];
+    assert.deepEqual(cards.map(card => card[2]), ['Children 0-59 months', 'Pregnant/Lactating', 'Indigenous People', 'Women 10-49 y/o']);
+    assert.equal(new Set(cards.map(card => card[1])).size, 4);
+    assert.match(text(html), /Children 0-59 months 2 Pregnant\/Lactating 0 0% Indigenous People No Available Data Women 10-49 y\/o 8/);
+});
+
+const facilityRows = values => render('demographic_socioeconomic', loaded(values)).match(/<section\b[^>]*>[\s\S]*?<\/section>/g);
+const segmentWidths = row => [...row.matchAll(/<span\b[^>]*style="[^"]*?\bwidth:([\d.]+)%/g)].map(match => Number(match[1]));
+
+test('facility count bars match their legends without presenting calculated shares as reported rates', () => {
+    const rows = facilityRows({ rhuCount: 10, bhsCount: 10, phlCount: 3, nonphlCount: 1, edcCount: 0, dccCount: 4 });
+    assert.deepEqual(rows.map(segmentWidths), [[50, 50], [75, 25], [0, 100]]);
+    assert.match(text(rows[0]), /Primary Health Facilities By count 20 Rural Health Units: 10 Barangay Health Stations: 10/);
+    for (const row of rows) {
+        assert.doesNotMatch(text(row), /%/);
+        const fills = [...row.matchAll(/<span style="[^"]*background-color:(#[\da-f]+)/gi)].map(m => m[1]);
+        const dots = [...row.matchAll(/<i style="[^"]*background:(#[\da-f]+)/gi)].map(m => m[1]);
+        assert.equal(new Set(fills).size, 2);
+        assert.deepEqual(fills, dots);
+    }
+});
+
+test('reported facility percentages take precedence and never mix with count-based widths', () => {
+    const rows = facilityRows({ rhuCount: 10, bhsCount: 10, rhuPct: 35, bhsPct: 25,
+        phlCount: 10, nonphlCount: 10, phlPct: 0, edcPct: 40 });
+    assert.deepEqual(rows.map(segmentWidths), [[35, 25], [0, 0], [40, 0]]);
+    assert.match(text(rows[0]), /Reported percentages 20 Rural Health Units: 10 \(35%\) Barangay Health Stations: 10 \(25%\)/);
+    assert.match(text(rows[1]), /PhilHealth Accredited: 10 \(0%\) Non-PhilHealth Accredited: 10$/);
+    assert.match(text(rows[2]), /Early Childhood Development: No Available Data \(40%\)/);
+});
+
+test('facility breakdowns distinguish zero counts from partial or missing counts', () => {
+    const rows = facilityRows({ rhuCount: 5, phlCount: 0, nonphlCount: 0 });
+    assert.deepEqual(rows.map(segmentWidths), [[], [0, 0], []]);
+    assert.match(text(rows[0]), /Not enough data for a breakdown 5 Rural Health Units: 5 Barangay Health Stations: No Available Data/);
+    assert.match(text(rows[1]), /By count 0 PhilHealth Accredited: 0 Non-PhilHealth Accredited: 0/);
+    assert.match(text(rows[2]), /Not enough data for a breakdown No Available Data/);
 });
 
 test('an empty equipment tool has one message even when a different tool reports zero', () => {

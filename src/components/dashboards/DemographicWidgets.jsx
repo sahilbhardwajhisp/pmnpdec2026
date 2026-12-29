@@ -1,4 +1,4 @@
-import { NO_DATA, displayNumber, displayPercent } from '../../utils/dataAvailability';
+import { NO_DATA, displayNumber, displayPercent, isReported, sharePercent } from '../../utils/dataAvailability';
 import { demographicIndicators, demographicCsv } from '../../utils/demographicIndicators';
 import { downloadCsv } from '../../utils/csvDownload';
 import React from 'react';
@@ -9,6 +9,9 @@ import { useDemographicAnalytics } from '../../utils/useDemographicAnalytics';
 
 ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend, ArcElement);
 
+const populationColors = ['#4caf50', '#2196f3', '#9c27b0', '#ff9800'];
+const [green, blue, purple, orange] = populationColors;
+const facilityColors = [[green, blue], [green, orange], [purple, blue]];
 
 function chartData(items, backgroundColor, options = {}) {
     return {
@@ -49,7 +52,7 @@ const DemographicWidgets = ({ filters = {}, offlineMode, actionsTarget }) => {
     }
 
     const v = analytics.values;
-    const brgyData = chartData(sections.barangays.items, ['#4caf50', '#2196f3', '#9c27b0', '#ff9800', '#f44336']);
+    const brgyData = chartData(sections.barangays.items, [...populationColors, '#f44336']);
     const incScrData = chartData(sections.sources.items, ['#4caf50', '#2196f3', '#795548', '#9c27b0', '#607d8b']);
     const incClassData = chartData(sections.classes.items, ['#2e7d32', '#4caf50', '#8bc34a', '#fbc02d', '#f57c00']);
     const popData = chartData(sections.ages.items, 'rgba(76, 175, 80, 0.8)', { label: 'Population', borderRadius: 6 });
@@ -59,9 +62,6 @@ const DemographicWidgets = ({ filters = {}, offlineMode, actionsTarget }) => {
             {exportAction}
             <div className="key-figures-panel">
                 <h3>{sections.key.label}</h3>
-                <p style={{ color: '#555', margin: '0 0 1rem' }}>
-                    {analytics.ou.name} · {filters.year ? 'Reporting year' : 'Latest reported year'}: <strong>{analytics.period}</strong>
-                </p>
                 <div className="indicators-row">
                     <div className="indicator-card">
                         <div className="indicator-name">Total Population</div>
@@ -90,8 +90,9 @@ const DemographicWidgets = ({ filters = {}, offlineMode, actionsTarget }) => {
                 <div className="coverage-section">
                     <h4>{sections.groups.label}</h4>
                     <div className="coverage-grid">
-                        {sections.groups.items.map(({ label, value, percent }) => (
-                            <div className="coverage-item" key={label}>
+                        {sections.groups.items.map(({ label, value, percent }, i) => (
+                            <div className="coverage-item demographic-group" key={label}
+                                style={{ '--group-accent': populationColors[i] }}>
                                 <div className="coverage-label">{label}</div>
                                 <div className="coverage-value">{displayNumber(value)}</div>
                                 {percent != null && <div className="coverage-perc">{displayPercent(percent)}</div>}
@@ -103,8 +104,7 @@ const DemographicWidgets = ({ filters = {}, offlineMode, actionsTarget }) => {
                 <div className="coverage-section" style={{ marginTop: '1.5rem' }}>
                     <h4 style={{ borderBottom: '1px solid #eee', paddingBottom: '8px', marginBottom: '15px' }}>{sections.facilities.label}</h4>
                     {sections.facilities.items.map((item, i) => (
-                        <MultiSegmentProgress key={item.label} item={item}
-                            colors={i === 1 ? ['#4caf50', '#ff9800'] : ['#2e7d32', '#4caf50']} />
+                        <FacilityBreakdown key={item.label} item={item} colors={facilityColors[i]} />
                     ))}
                 </div>
             </div>
@@ -190,28 +190,28 @@ const DemographicWidgets = ({ filters = {}, offlineMode, actionsTarget }) => {
     );
 };
 
-const MultiSegmentProgress = ({ item: { label, items: segments, value: totalValue, percent: totalPercent }, colors }) => {
+const FacilityBreakdown = ({ item: { label, items: segments, value: totalValue, percent: totalPercent }, colors }) => {
+    // Never mix reported rates with calculated shares, or turn a partial count into a full bar.
+    const hasRates = segments.some(({ percent }) => isReported(percent));
+    const completeCounts = segments.every(({ value }) => isReported(value) && value >= 0);
+    const basis = hasRates ? 'Reported percentages' : completeCounts ? 'By count' : null;
 
     return (
-        <div className="progress-item multi" style={{ marginBottom: '1.5rem' }}>
-            <div className="progress-label" style={{ marginBottom: '8px', fontWeight: '600' }}>{label}</div>
+        <section className="progress-item multi" style={{ marginBottom: '1.5rem' }}>
+            <div className="progress-label facility-heading">
+                <h5>{label}</h5>
+                {basis && <small>{basis}</small>}
+            </div>
 
             <div className="progress-bar-container" style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                <div className="progress-bar" style={{
-                    display: 'flex', flex: 1, background: '#eee', height: '24px', borderRadius: '4px', overflow: 'hidden'
-                }}>
-                    {segments.map((seg, idx) => (
-                        <div
-                            key={idx}
-                            style={{
-                                width: `${seg.percent ?? 0}%`,
-                                backgroundColor: colors[idx],
-                                height: '100%',
-                                transition: 'width 0.4s ease'
-                            }}
-                        />
-                    ))}
-                </div>
+                {basis ? (
+                    <div className="progress-bar combined-bg" aria-hidden="true">
+                        {segments.map(({ label: segmentLabel, value, percent }, idx) => {
+                            const width = hasRates ? (percent ?? 0) : (sharePercent(value, totalValue) ?? 0);
+                            return <span key={segmentLabel} style={{ width: `${Math.max(0, width)}%`, backgroundColor: colors[idx] }} />;
+                        })}
+                    </div>
+                ) : <span className="facility-no-breakdown">Not enough data for a breakdown</span>}
                 <span className="progress-value" style={{ minWidth: '85px', textAlign: 'right', fontWeight: 'bold' }}>
                     {displayNumber(totalValue)}{totalPercent != null && ` (${displayPercent(totalPercent)})`}
                 </span>
@@ -221,7 +221,7 @@ const MultiSegmentProgress = ({ item: { label, items: segments, value: totalValu
                 {segments.map((seg, idx) => {
                     const segmentPerc = seg.percent;
                     return (
-                        <div key={idx} style={{
+                        <div key={seg.label} style={{
                             display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.7rem',
                             background: '#f4f4f4', padding: '2px 8px', borderRadius: '12px'
                         }}>
@@ -233,7 +233,7 @@ const MultiSegmentProgress = ({ item: { label, items: segments, value: totalValu
                     );
                 })}
             </div>
-        </div>
+        </section>
     );
 };
 
